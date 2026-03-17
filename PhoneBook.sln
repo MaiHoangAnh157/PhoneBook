@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhoneBook", "PhoneBook\PhoneBook.csproj", "{CAC27C61-05C9-4727-B1D8-375794791DEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAC27C61-05C9-4727-B1D8-375794791DEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAC27C61-05C9-4727-B1D8-375794791DEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAC27C61-05C9-4727-B1D8-375794791DEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAC27C61-05C9-4727-B1D8-375794791DEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6B8423F-F294-48A0-81A2-9B0586E9AA92}
+	EndGlobalSection
+EndGlobal
